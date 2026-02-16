@@ -1,0 +1,55 @@
+.sectionTitle {
+  letter-spacing: 0.08em;
+  margin-bottom:8px;
+}
+
+.link {
+  position: relative;
+  border-radius: var(--mantine-radius-md);
+  padding: 5px 10px; /* slightly more horizontal breathing room */
+  transition: background-color 120ms ease;
+}
+
+/* better hover */
+.link:hover {
+  background-color: light-dark(rgba(0, 0, 0, 0.04), rgba(255, 255, 255, 0.06));
+}
+
+/* active background */
+.link[data-active] {
+  background-color: light-dark(rgba(18, 184, 134, 0.12), rgba(18, 184, 134, 0.22));
+}
+
+/* active right bar */
+.link[data-active]::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 4px;
+  bottom: 4px;
+  width: 4px;
+  border-radius: 999px;
+  background: var(--mantine-color-teal-6);
+}
+
+.body {
+  width: 100%;
+}
+
+.label {
+  font-weight: 500;
+}
+
+/* icon chip pops when active */
+.link[data-active] .icon {
+  background: var(--mantine-color-teal-6);
+  color: var(--mantine-color-white);
+}
+
+.icon {
+  transition: transform 120ms ease;
+}
+
+.link:hover .icon {
+  transform: translateY(-1px);
+}

@@ -1,0 +1,23 @@
+.brand {
+  cursor: pointer;
+  display: inline-flex; /* important for transform */
+  transition: transform 140ms ease;
+}
+
+.brand:hover {
+  transform: scale(1.02);
+}
+
+.iconBox {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(
+    135deg,
+    var(--mantine-color-green-7),
+    var(--mantine-color-teal-4)
+  );
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.10);
+}
